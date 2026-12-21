@@ -1,1 +1,15 @@
-# use here COPY 1_13 .
+FROM golang:1.16
+
+WORKDIR /usr/src/app
+
+COPY 1_13 .
+
+RUN go build
+
+# le dice a quien inspeccione la imagen: «Esta aplicación utiliza el puerto 8080».
+EXPOSE 8080
+
+
+ENV REQUEST_ORIGIN=http://localhost:5001
+
+CMD ["./server"]
