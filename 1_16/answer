@@ -1,0 +1,7 @@
+Application URL: https://web-lab-p83y.onrender.com/
+
+I deployed my Node.js and Express application to Render using the Docker image published on Docker Hub.
+
+I configured the application to use the PORT environment variable provided by Render, rebuilt the Docker image, and pushed the updated image to Docker Hub.
+
+Render automatically deploys the container and makes the application accessible through a public URL.
