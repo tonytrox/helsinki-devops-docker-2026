@@ -1,0 +1,6 @@
+docker build -t web-lab .
+docker run -d -p 3000:3000 --name web-lab-container web-lab
+docker login
+docker tag web-lab gilbertantony/devops-docker-1.15
+docker push gilbertantony/devops-docker-1.15
+printf '%s\n' 'gilbertantony/devops-docker-1.15' > ../repository
